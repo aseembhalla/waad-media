@@ -4846,70 +4846,8 @@
    "failed": false
   },
   {
-   "slug": "india-gdp-q2-2026",
-   "at": "2026-12-02T13:00:00Z",
-   "title": "India GDP Growth July-September 2026 vs China",
-   "caption": "India's economy grew 7.9% in July-September 2026, a touch slower than 8.1% a year ago.\n\nThat is still 1.8 times China's 4.5%. Real GDP for the quarter: ₹81.39 lakh crore; nominal growth 12.5%.\nMoSPI estimates released 30 Nov 2026; quarterly figures get revised.\n\nCan India keep up this pace?\n\nSource: The Tribune (ANI), quoting MoSPI (India's GDP grows 7.9% in Q2 FY27, nominal GDP expands 12.5%); MLQ.ai, quoting MoSPI (India's economy grows 7.9% in July-September, beating forecasts); National Bureau of Statistics of China (Preliminary Accounting Results of GDP for the Third Quarter of 2026).\n\nFollow @worldasadataset for the world, quantified.\n\n#india #gdp #economy #indianeconomy #finance #data #dataviz #worldasadataset",
-   "slides": [
-    "media/india-gdp-q2-2026/slide_01.jpg",
-    "media/india-gdp-q2-2026/slide_02.jpg",
-    "media/india-gdp-q2-2026/slide_03.jpg",
-    "media/india-gdp-q2-2026/slide_04.jpg",
-    "media/india-gdp-q2-2026/slide_05.jpg",
-    "media/india-gdp-q2-2026/slide_06.jpg",
-    "media/india-gdp-q2-2026/slide_07.jpg"
-   ],
-   "reel": null,
-   "carousel": {
-    "ig_carousel": {
-     "s": "pending",
-     "t": "2026-12-02T13:00:00Z"
-    },
-    "fb_carousel": {
-     "s": "pending",
-     "t": "2026-12-02T13:00:00Z"
-    },
-    "threads": {
-     "s": "pending",
-     "t": "2026-12-02T13:00:00Z"
-    },
-    "bsky": {
-     "s": "pending",
-     "t": "2026-12-02T13:00:00Z"
-    },
-    "pin": {
-     "s": "off"
-    }
-   },
-   "video": {
-    "ig_reel": {
-     "s": "pending",
-     "t": "2026-12-04T16:00:00Z"
-    },
-    "fb_reel": {
-     "s": "pending",
-     "t": "2026-12-04T16:00:00Z"
-    },
-    "threads_reel": {
-     "s": "pending",
-     "t": "2026-12-04T16:00:00Z"
-    },
-    "bsky_reel": {
-     "s": "pending",
-     "t": "2026-12-04T16:00:00Z"
-    },
-    "yt_short": {
-     "s": "pending",
-     "t": "2026-12-04T16:00:00Z"
-    }
-   },
-   "published": false,
-   "partial": false,
-   "failed": false
-  },
-  {
    "slug": "nobel-prizes-by-country",
-   "at": "2026-12-03T13:00:00Z",
+   "at": "2026-12-02T13:00:00Z",
    "title": "Nobel Prize Winners by Country of Birth (1901-2026)",
    "caption": "299 Nobel Prize winners were born in the United States, the most of any country.\n\nNext: the UK (110), Germany (86), France (64) and Japan (31). Counts use country of birth in today's borders, 1901-2026.\nOf 1,000 individual laureates, 69 are women.\nSource: Nobel Prize official data (api.nobelprize.org).\n\nWhich Nobel Prize would you most like to win?\n\nSource: Nobel Prize Outreach (official API) (Nobel Prize laureates, api.nobelprize.org 2.1).\n\nFollow @worldasadataset for the world, quantified.\n\n#nobelprize #science #history #physics #literature #didyouknow #dataviz #worldasadataset",
    "slides": [
@@ -4923,19 +4861,19 @@
    "carousel": {
     "ig_carousel": {
      "s": "pending",
-     "t": "2026-12-03T13:00:00Z"
+     "t": "2026-12-02T13:00:00Z"
     },
     "fb_carousel": {
      "s": "pending",
-     "t": "2026-12-03T13:00:00Z"
+     "t": "2026-12-02T13:00:00Z"
     },
     "threads": {
      "s": "pending",
-     "t": "2026-12-03T13:00:00Z"
+     "t": "2026-12-02T13:00:00Z"
     },
     "bsky": {
      "s": "pending",
-     "t": "2026-12-03T13:00:00Z"
+     "t": "2026-12-02T13:00:00Z"
     },
     "pin": {
      "s": "off"
@@ -4944,85 +4882,23 @@
    "video": {
     "ig_reel": {
      "s": "pending",
-     "t": "2026-12-05T16:00:00Z"
+     "t": "2026-12-04T16:00:00Z"
     },
     "fb_reel": {
      "s": "pending",
-     "t": "2026-12-05T16:00:00Z"
+     "t": "2026-12-04T16:00:00Z"
     },
     "threads_reel": {
      "s": "pending",
-     "t": "2026-12-05T16:00:00Z"
+     "t": "2026-12-04T16:00:00Z"
     },
     "bsky_reel": {
      "s": "pending",
-     "t": "2026-12-05T16:00:00Z"
+     "t": "2026-12-04T16:00:00Z"
     },
     "yt_short": {
      "s": "pending",
-     "t": "2026-12-05T16:00:00Z"
-    }
-   },
-   "published": false,
-   "partial": false,
-   "failed": false
-  },
-  {
-   "slug": "spain-election-2026",
-   "at": "2026-12-04T13:00:00Z",
-   "title": "Spain's 2026 General Election Results in Numbers",
-   "caption": "Spain's biggest party lost 5 seats and still won the election: PP 132, PSOE 116, Vox 52.\n\nNo party reached the 176 seats needed to govern alone. Vox went from 33 to 52 seats; PSOE lost 5.\nProvisional results, over 99% counted.\n\nWho gains most from a result like this?\n\nSource: ABC News (Australia) (Spanish election may bring far-right party into government for first time since Franco); Catalan News (Spanish election results: right-wing bloc win Congress majority); Wikipedia (2023 Spanish general election).\n\nFollow @worldasadataset for the world, quantified.\n\n#spain #spainelection #elections #europe #politics #data #dataviz #worldasadataset",
-   "slides": [
-    "media/spain-election-2026/slide_01.jpg",
-    "media/spain-election-2026/slide_02.jpg",
-    "media/spain-election-2026/slide_03.jpg",
-    "media/spain-election-2026/slide_04.jpg",
-    "media/spain-election-2026/slide_05.jpg",
-    "media/spain-election-2026/slide_06.jpg",
-    "media/spain-election-2026/slide_07.jpg"
-   ],
-   "reel": null,
-   "carousel": {
-    "ig_carousel": {
-     "s": "pending",
-     "t": "2026-12-04T13:00:00Z"
-    },
-    "fb_carousel": {
-     "s": "pending",
-     "t": "2026-12-04T13:00:00Z"
-    },
-    "threads": {
-     "s": "pending",
-     "t": "2026-12-04T13:00:00Z"
-    },
-    "bsky": {
-     "s": "pending",
-     "t": "2026-12-04T13:00:00Z"
-    },
-    "pin": {
-     "s": "off"
-    }
-   },
-   "video": {
-    "ig_reel": {
-     "s": "pending",
-     "t": "2026-12-06T16:00:00Z"
-    },
-    "fb_reel": {
-     "s": "pending",
-     "t": "2026-12-06T16:00:00Z"
-    },
-    "threads_reel": {
-     "s": "pending",
-     "t": "2026-12-06T16:00:00Z"
-    },
-    "bsky_reel": {
-     "s": "pending",
-     "t": "2026-12-06T16:00:00Z"
-    },
-    "yt_short": {
-     "s": "pending",
-     "t": "2026-12-06T16:00:00Z"
+     "t": "2026-12-04T16:00:00Z"
     }
    },
    "published": false,
@@ -5031,7 +4907,7 @@
   },
   {
    "slug": "highest-grossing-films",
-   "at": "2026-12-05T13:00:00Z",
+   "at": "2026-12-03T13:00:00Z",
    "title": "The 15 Highest-Grossing Films of All Time (Nov 2026)",
    "caption": "Avengers: Endgame is still the highest-grossing film ever: $2.94 billion worldwide.\n\nAvatar is $19 million behind at $2.92 billion. Spider-Man: Brand New Day (2026, still in cinemas) is third with $2.52 billion.\nFor every film in the top 8, most of the money came from outside the US and Canada.\nBox Office Mojo, worldwide cinema grosses as of 11 Nov 2026, not adjusted for inflation.\n\nWhich film on this list have you watched in a cinema?\n\nSource: Box Office Mojo (IMDbPro) (Top Lifetime Grosses, worldwide).\n\nFollow @worldasadataset for the world, quantified.\n\n#movies #boxoffice #film #cinema #avatar #marvel #dataviz #worldasadataset",
    "slides": [
@@ -5045,19 +4921,19 @@
    "carousel": {
     "ig_carousel": {
      "s": "pending",
-     "t": "2026-12-05T13:00:00Z"
+     "t": "2026-12-03T13:00:00Z"
     },
     "fb_carousel": {
      "s": "pending",
-     "t": "2026-12-05T13:00:00Z"
+     "t": "2026-12-03T13:00:00Z"
     },
     "threads": {
      "s": "pending",
-     "t": "2026-12-05T13:00:00Z"
+     "t": "2026-12-03T13:00:00Z"
     },
     "bsky": {
      "s": "pending",
-     "t": "2026-12-05T13:00:00Z"
+     "t": "2026-12-03T13:00:00Z"
     },
     "pin": {
      "s": "off"
@@ -5066,23 +4942,23 @@
    "video": {
     "ig_reel": {
      "s": "pending",
-     "t": "2026-12-07T16:00:00Z"
+     "t": "2026-12-05T16:00:00Z"
     },
     "fb_reel": {
      "s": "pending",
-     "t": "2026-12-07T16:00:00Z"
+     "t": "2026-12-05T16:00:00Z"
     },
     "threads_reel": {
      "s": "pending",
-     "t": "2026-12-07T16:00:00Z"
+     "t": "2026-12-05T16:00:00Z"
     },
     "bsky_reel": {
      "s": "pending",
-     "t": "2026-12-07T16:00:00Z"
+     "t": "2026-12-05T16:00:00Z"
     },
     "yt_short": {
      "s": "pending",
-     "t": "2026-12-07T16:00:00Z"
+     "t": "2026-12-05T16:00:00Z"
     }
    },
    "published": false,
@@ -5091,7 +4967,7 @@
   },
   {
    "slug": "electric-car-share",
-   "at": "2026-12-06T13:00:00Z",
+   "at": "2026-12-04T13:00:00Z",
    "title": "Electric Cars' Share of New Car Sales by Country (2025)",
    "caption": "97% of new cars sold in Norway in 2025 were electric.\n\nWorldwide it was 25%, up from 4% in 2020. China reached 53%, the EU 27%, the US 10% and India 4%.\nIEA Global EV Outlook 2026 via Our World in Data. Electric = battery-electric and plug-in hybrid.\n\nWould your next car be electric?\n\nSource: International Energy Agency, via Our World in Data (Global EV Outlook 2026: share of new cars sold that are electric).\n\nFollow @worldasadataset for the world, quantified.\n\n#ev #electriccars #tesla #cleanenergy #cars #norway #dataviz #worldasadataset",
    "slides": [
@@ -5105,19 +4981,19 @@
    "carousel": {
     "ig_carousel": {
      "s": "pending",
-     "t": "2026-12-06T13:00:00Z"
+     "t": "2026-12-04T13:00:00Z"
     },
     "fb_carousel": {
      "s": "pending",
-     "t": "2026-12-06T13:00:00Z"
+     "t": "2026-12-04T13:00:00Z"
     },
     "threads": {
      "s": "pending",
-     "t": "2026-12-06T13:00:00Z"
+     "t": "2026-12-04T13:00:00Z"
     },
     "bsky": {
      "s": "pending",
-     "t": "2026-12-06T13:00:00Z"
+     "t": "2026-12-04T13:00:00Z"
     },
     "pin": {
      "s": "off"
@@ -5126,269 +5002,23 @@
    "video": {
     "ig_reel": {
      "s": "pending",
-     "t": "2026-12-08T16:00:00Z"
+     "t": "2026-12-06T16:00:00Z"
     },
     "fb_reel": {
      "s": "pending",
-     "t": "2026-12-08T16:00:00Z"
+     "t": "2026-12-06T16:00:00Z"
     },
     "threads_reel": {
      "s": "pending",
-     "t": "2026-12-08T16:00:00Z"
+     "t": "2026-12-06T16:00:00Z"
     },
     "bsky_reel": {
      "s": "pending",
-     "t": "2026-12-08T16:00:00Z"
+     "t": "2026-12-06T16:00:00Z"
     },
     "yt_short": {
      "s": "pending",
-     "t": "2026-12-08T16:00:00Z"
-    }
-   },
-   "published": false,
-   "partial": false,
-   "failed": false
-  },
-  {
-   "slug": "lok-sabha-seats-per-mp",
-   "at": "2026-12-07T13:00:00Z",
-   "title": "Lok Sabha Seats: People per MP by State",
-   "caption": "A Rajasthan MP represents 1.6 times as many people as a Kerala MP (Census 2011).\n\nSeat shares still follow the 1971 census. The bills introduced on 30 Nov raise every state's seats by 50% and freeze each state's share until 2051.\nPRS data; Andhra Pradesh includes Telangana. Seats by population are PRS projections.\n\nShould seats follow population, or stay as they are?\n\nSource: PRS Legislative Research (CC BY 4.0) (The Constitution (131st Amendment) Bill, 2026: Annexure Table 1); PRS Legislative Research (The Delimitation (Second) Bill, 2026); ANI (Arjun Ram Meghwal tables Delimitation (Second) Bill in Lok Sabha).\n\nFollow @worldasadataset for the world, quantified.\n\n#india #delimitation #loksabha #parliament #census #indianpolitics #dataviz #worldasadataset",
-   "slides": [
-    "media/lok-sabha-seats-per-mp/slide_01.jpg",
-    "media/lok-sabha-seats-per-mp/slide_02.jpg",
-    "media/lok-sabha-seats-per-mp/slide_03.jpg",
-    "media/lok-sabha-seats-per-mp/slide_04.jpg",
-    "media/lok-sabha-seats-per-mp/slide_05.jpg",
-    "media/lok-sabha-seats-per-mp/slide_06.jpg",
-    "media/lok-sabha-seats-per-mp/slide_07.jpg"
-   ],
-   "reel": null,
-   "carousel": {
-    "ig_carousel": {
-     "s": "pending",
-     "t": "2026-12-07T13:00:00Z"
-    },
-    "fb_carousel": {
-     "s": "pending",
-     "t": "2026-12-07T13:00:00Z"
-    },
-    "threads": {
-     "s": "pending",
-     "t": "2026-12-07T13:00:00Z"
-    },
-    "bsky": {
-     "s": "pending",
-     "t": "2026-12-07T13:00:00Z"
-    },
-    "pin": {
-     "s": "off"
-    }
-   },
-   "video": {
-    "ig_reel": {
-     "s": "pending",
-     "t": "2026-12-09T16:00:00Z"
-    },
-    "fb_reel": {
-     "s": "pending",
-     "t": "2026-12-09T16:00:00Z"
-    },
-    "threads_reel": {
-     "s": "pending",
-     "t": "2026-12-09T16:00:00Z"
-    },
-    "bsky_reel": {
-     "s": "pending",
-     "t": "2026-12-09T16:00:00Z"
-    },
-    "yt_short": {
-     "s": "pending",
-     "t": "2026-12-09T16:00:00Z"
-    }
-   },
-   "published": false,
-   "partial": false,
-   "failed": false
-  },
-  {
-   "slug": "rbi-repo-rate",
-   "at": "2026-12-08T13:00:00Z",
-   "title": "RBI Repo Rate History: From Cuts to a Hike",
-   "caption": "The RBI cut rates four times in 2025, then hiked to 5.50%: the first hike since 2023.\n\nThe repo rate fell from 6.50% to 5.25% (125 bps) before October's 25 bps hike. CPI inflation hit 4.82% in August; the RBI projected about 6.0% for this quarter.\nRates set by the RBI Monetary Policy Committee.\n\nIs your EMI going up next?\n\nSource: Deccan Herald (RBI hikes policy rates by 25 bps to 5.5%); GoodReturns (RBI MPC October 2026: repo rate raised 25 bps to 5.50%); IndianPayCalculator, quoting RBI (Repo rate 5.50 percent, October 2026).\n\nFollow @worldasadataset for the world, quantified.\n\n#rbi #reporate #emi #india #finance #personalfinance #dataviz #worldasadataset",
-   "slides": [
-    "media/rbi-repo-rate/slide_01.jpg",
-    "media/rbi-repo-rate/slide_02.jpg",
-    "media/rbi-repo-rate/slide_03.jpg",
-    "media/rbi-repo-rate/slide_04.jpg",
-    "media/rbi-repo-rate/slide_05.jpg",
-    "media/rbi-repo-rate/slide_06.jpg",
-    "media/rbi-repo-rate/slide_07.jpg"
-   ],
-   "reel": null,
-   "carousel": {
-    "ig_carousel": {
-     "s": "pending",
-     "t": "2026-12-08T13:00:00Z"
-    },
-    "fb_carousel": {
-     "s": "pending",
-     "t": "2026-12-08T13:00:00Z"
-    },
-    "threads": {
-     "s": "pending",
-     "t": "2026-12-08T13:00:00Z"
-    },
-    "bsky": {
-     "s": "pending",
-     "t": "2026-12-08T13:00:00Z"
-    },
-    "pin": {
-     "s": "off"
-    }
-   },
-   "video": {
-    "ig_reel": {
-     "s": "pending",
-     "t": "2026-12-10T16:00:00Z"
-    },
-    "fb_reel": {
-     "s": "pending",
-     "t": "2026-12-10T16:00:00Z"
-    },
-    "threads_reel": {
-     "s": "pending",
-     "t": "2026-12-10T16:00:00Z"
-    },
-    "bsky_reel": {
-     "s": "pending",
-     "t": "2026-12-10T16:00:00Z"
-    },
-    "yt_short": {
-     "s": "pending",
-     "t": "2026-12-10T16:00:00Z"
-    }
-   },
-   "published": false,
-   "partial": false,
-   "failed": false
-  },
-  {
-   "slug": "biggest-trailer-launches",
-   "at": "2026-12-09T13:00:00Z",
-   "title": "Most-Viewed Trailers in 24 Hours: Spider-Man vs Doomsday",
-   "caption": "Avengers: Doomsday's trailer got 503m views in a day and is still only No. 2.\n\nSpider-Man: Brand New Day holds the record with 718.6m views in 24 hours, 2.0x No Way Home. GTA VI's 475m is the biggest game trailer.\nStudio-announced cross-platform counts.\n\nWhich one wins the box office?\n\nSource: Variety ('Spider-Man: Brand New Day' trailer shatters record with 718.6 million views); Variety ('Avengers: Doomsday' trailer hits 503 million views in one day); StyleRave (Box Office Forecast list) (Avengers: Doomsday trailer breaks records with 503 million views).\n\nFollow @worldasadataset for the world, quantified.\n\n#marvel #avengersdoomsday #spiderman #movies #trailer #gta6 #dataviz #worldasadataset",
-   "slides": [
-    "media/biggest-trailer-launches/slide_01.jpg",
-    "media/biggest-trailer-launches/slide_02.jpg",
-    "media/biggest-trailer-launches/slide_03.jpg",
-    "media/biggest-trailer-launches/slide_04.jpg",
-    "media/biggest-trailer-launches/slide_05.jpg",
-    "media/biggest-trailer-launches/slide_06.jpg"
-   ],
-   "reel": null,
-   "carousel": {
-    "ig_carousel": {
-     "s": "pending",
-     "t": "2026-12-09T13:00:00Z"
-    },
-    "fb_carousel": {
-     "s": "pending",
-     "t": "2026-12-09T13:00:00Z"
-    },
-    "threads": {
-     "s": "pending",
-     "t": "2026-12-09T13:00:00Z"
-    },
-    "bsky": {
-     "s": "pending",
-     "t": "2026-12-09T13:00:00Z"
-    },
-    "pin": {
-     "s": "off"
-    }
-   },
-   "video": {
-    "ig_reel": {
-     "s": "pending",
-     "t": "2026-12-11T16:00:00Z"
-    },
-    "fb_reel": {
-     "s": "pending",
-     "t": "2026-12-11T16:00:00Z"
-    },
-    "threads_reel": {
-     "s": "pending",
-     "t": "2026-12-11T16:00:00Z"
-    },
-    "bsky_reel": {
-     "s": "pending",
-     "t": "2026-12-11T16:00:00Z"
-    },
-    "yt_short": {
-     "s": "pending",
-     "t": "2026-12-11T16:00:00Z"
-    }
-   },
-   "published": false,
-   "partial": false,
-   "failed": false
-  },
-  {
-   "slug": "christmas-songs-streams",
-   "at": "2026-12-10T13:00:00Z",
-   "title": "Most-Streamed Christmas Songs on Spotify (2026)",
-   "caption": "Spotify's No. 3 Christmas song is about to lose its spot: Santa Tell Me leads Snowman by just 7.9m streams.\n\nAll I Want for Christmas Is You leads with 2.59bn streams, then Last Christmas at 2.31bn. Together they take 31% of the top 10's streams.\nSpotify counts compiled by Kworb, as of 22 Nov 2026.\n\nAriana or Sia: who takes third by Christmas?\n\nSource: B105.7 (Kworb Spotify data) (Top 10 Highest-Earning Christmas Songs on Spotify (2026)); World Today News (Top 10 most streamed Christmas songs on Spotify).\n\nFollow @worldasadataset for the world, quantified.\n\n#christmas #christmasmusic #mariahcarey #spotify #music #arianagrande #dataviz #worldasadataset",
-   "slides": [
-    "media/christmas-songs-streams/slide_01.jpg",
-    "media/christmas-songs-streams/slide_02.jpg",
-    "media/christmas-songs-streams/slide_03.jpg",
-    "media/christmas-songs-streams/slide_04.jpg",
-    "media/christmas-songs-streams/slide_05.jpg",
-    "media/christmas-songs-streams/slide_06.jpg"
-   ],
-   "reel": null,
-   "carousel": {
-    "ig_carousel": {
-     "s": "pending",
-     "t": "2026-12-10T13:00:00Z"
-    },
-    "fb_carousel": {
-     "s": "pending",
-     "t": "2026-12-10T13:00:00Z"
-    },
-    "threads": {
-     "s": "pending",
-     "t": "2026-12-10T13:00:00Z"
-    },
-    "bsky": {
-     "s": "pending",
-     "t": "2026-12-10T13:00:00Z"
-    },
-    "pin": {
-     "s": "off"
-    }
-   },
-   "video": {
-    "ig_reel": {
-     "s": "pending",
-     "t": "2026-12-12T16:00:00Z"
-    },
-    "fb_reel": {
-     "s": "pending",
-     "t": "2026-12-12T16:00:00Z"
-    },
-    "threads_reel": {
-     "s": "pending",
-     "t": "2026-12-12T16:00:00Z"
-    },
-    "bsky_reel": {
-     "s": "pending",
-     "t": "2026-12-12T16:00:00Z"
-    },
-    "yt_short": {
-     "s": "pending",
-     "t": "2026-12-12T16:00:00Z"
+     "t": "2026-12-06T16:00:00Z"
     }
    },
    "published": false,
