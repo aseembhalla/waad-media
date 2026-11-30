@@ -5086,6 +5086,68 @@
    "published": false,
    "partial": false,
    "failed": false
+  },
+  {
+   "slug": "lok-sabha-seats-per-mp",
+   "at": "2026-12-06T13:00:00Z",
+   "title": "Lok Sabha Seats: People per MP by State",
+   "caption": "A Rajasthan MP represents 1.6 times as many people as a Kerala MP (Census 2011).\n\nSeat shares still follow the 1971 census. The bills introduced on 30 Nov raise every state's seats by 50% and freeze each state's share until 2051.\nPRS data; Andhra Pradesh includes Telangana. Seats by population are PRS projections.\n\nShould seats follow population, or stay as they are?\n\nSource: PRS Legislative Research (CC BY 4.0) (The Constitution (131st Amendment) Bill, 2026: Annexure Table 1); PRS Legislative Research (The Delimitation (Second) Bill, 2026); ANI (Arjun Ram Meghwal tables Delimitation (Second) Bill in Lok Sabha).\n\nFollow @worldasadataset for the world, quantified.\n\n#india #delimitation #loksabha #parliament #census #indianpolitics #dataviz #worldasadataset",
+   "slides": [
+    "media/lok-sabha-seats-per-mp/slide_01.jpg",
+    "media/lok-sabha-seats-per-mp/slide_02.jpg",
+    "media/lok-sabha-seats-per-mp/slide_03.jpg",
+    "media/lok-sabha-seats-per-mp/slide_04.jpg",
+    "media/lok-sabha-seats-per-mp/slide_05.jpg",
+    "media/lok-sabha-seats-per-mp/slide_06.jpg",
+    "media/lok-sabha-seats-per-mp/slide_07.jpg"
+   ],
+   "reel": null,
+   "carousel": {
+    "ig_carousel": {
+     "s": "pending",
+     "t": "2026-12-06T13:00:00Z"
+    },
+    "fb_carousel": {
+     "s": "pending",
+     "t": "2026-12-06T13:00:00Z"
+    },
+    "threads": {
+     "s": "pending",
+     "t": "2026-12-06T13:00:00Z"
+    },
+    "bsky": {
+     "s": "pending",
+     "t": "2026-12-06T13:00:00Z"
+    },
+    "pin": {
+     "s": "off"
+    }
+   },
+   "video": {
+    "ig_reel": {
+     "s": "pending",
+     "t": "2026-12-08T16:00:00Z"
+    },
+    "fb_reel": {
+     "s": "pending",
+     "t": "2026-12-08T16:00:00Z"
+    },
+    "threads_reel": {
+     "s": "pending",
+     "t": "2026-12-08T16:00:00Z"
+    },
+    "bsky_reel": {
+     "s": "pending",
+     "t": "2026-12-08T16:00:00Z"
+    },
+    "yt_short": {
+     "s": "pending",
+     "t": "2026-12-08T16:00:00Z"
+    }
+   },
+   "published": false,
+   "partial": false,
+   "failed": false
   }
  ]
 }
