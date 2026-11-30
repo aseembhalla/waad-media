@@ -5148,6 +5148,68 @@
    "published": false,
    "partial": false,
    "failed": false
+  },
+  {
+   "slug": "rbi-repo-rate",
+   "at": "2026-12-07T13:00:00Z",
+   "title": "RBI Repo Rate History: From Cuts to a Hike",
+   "caption": "The RBI cut rates four times in 2025, then hiked to 5.50%: the first hike since 2023.\n\nThe repo rate fell from 6.50% to 5.25% (125 bps) before October's 25 bps hike. CPI inflation hit 4.82% in August; the RBI projected about 6.0% for this quarter.\nRates set by the RBI Monetary Policy Committee.\n\nIs your EMI going up next?\n\nSource: Deccan Herald (RBI hikes policy rates by 25 bps to 5.5%); GoodReturns (RBI MPC October 2026: repo rate raised 25 bps to 5.50%); IndianPayCalculator, quoting RBI (Repo rate 5.50 percent, October 2026).\n\nFollow @worldasadataset for the world, quantified.\n\n#rbi #reporate #emi #india #finance #personalfinance #dataviz #worldasadataset",
+   "slides": [
+    "media/rbi-repo-rate/slide_01.jpg",
+    "media/rbi-repo-rate/slide_02.jpg",
+    "media/rbi-repo-rate/slide_03.jpg",
+    "media/rbi-repo-rate/slide_04.jpg",
+    "media/rbi-repo-rate/slide_05.jpg",
+    "media/rbi-repo-rate/slide_06.jpg",
+    "media/rbi-repo-rate/slide_07.jpg"
+   ],
+   "reel": null,
+   "carousel": {
+    "ig_carousel": {
+     "s": "pending",
+     "t": "2026-12-07T13:00:00Z"
+    },
+    "fb_carousel": {
+     "s": "pending",
+     "t": "2026-12-07T13:00:00Z"
+    },
+    "threads": {
+     "s": "pending",
+     "t": "2026-12-07T13:00:00Z"
+    },
+    "bsky": {
+     "s": "pending",
+     "t": "2026-12-07T13:00:00Z"
+    },
+    "pin": {
+     "s": "off"
+    }
+   },
+   "video": {
+    "ig_reel": {
+     "s": "pending",
+     "t": "2026-12-09T16:00:00Z"
+    },
+    "fb_reel": {
+     "s": "pending",
+     "t": "2026-12-09T16:00:00Z"
+    },
+    "threads_reel": {
+     "s": "pending",
+     "t": "2026-12-09T16:00:00Z"
+    },
+    "bsky_reel": {
+     "s": "pending",
+     "t": "2026-12-09T16:00:00Z"
+    },
+    "yt_short": {
+     "s": "pending",
+     "t": "2026-12-09T16:00:00Z"
+    }
+   },
+   "published": false,
+   "partial": false,
+   "failed": false
   }
  ]
 }
