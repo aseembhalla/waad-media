@@ -5210,6 +5210,67 @@
    "published": false,
    "partial": false,
    "failed": false
+  },
+  {
+   "slug": "biggest-trailer-launches",
+   "at": "2026-12-08T13:00:00Z",
+   "title": "Most-Viewed Trailers in 24 Hours: Spider-Man vs Doomsday",
+   "caption": "Avengers: Doomsday's trailer got 503m views in a day and is still only No. 2.\n\nSpider-Man: Brand New Day holds the record with 718.6m views in 24 hours, 2.0x No Way Home. GTA VI's 475m is the biggest game trailer.\nStudio-announced cross-platform counts.\n\nWhich one wins the box office?\n\nSource: Variety ('Spider-Man: Brand New Day' trailer shatters record with 718.6 million views); Variety ('Avengers: Doomsday' trailer hits 503 million views in one day); StyleRave (Box Office Forecast list) (Avengers: Doomsday trailer breaks records with 503 million views).\n\nFollow @worldasadataset for the world, quantified.\n\n#marvel #avengersdoomsday #spiderman #movies #trailer #gta6 #dataviz #worldasadataset",
+   "slides": [
+    "media/biggest-trailer-launches/slide_01.jpg",
+    "media/biggest-trailer-launches/slide_02.jpg",
+    "media/biggest-trailer-launches/slide_03.jpg",
+    "media/biggest-trailer-launches/slide_04.jpg",
+    "media/biggest-trailer-launches/slide_05.jpg",
+    "media/biggest-trailer-launches/slide_06.jpg"
+   ],
+   "reel": null,
+   "carousel": {
+    "ig_carousel": {
+     "s": "pending",
+     "t": "2026-12-08T13:00:00Z"
+    },
+    "fb_carousel": {
+     "s": "pending",
+     "t": "2026-12-08T13:00:00Z"
+    },
+    "threads": {
+     "s": "pending",
+     "t": "2026-12-08T13:00:00Z"
+    },
+    "bsky": {
+     "s": "pending",
+     "t": "2026-12-08T13:00:00Z"
+    },
+    "pin": {
+     "s": "off"
+    }
+   },
+   "video": {
+    "ig_reel": {
+     "s": "pending",
+     "t": "2026-12-10T16:00:00Z"
+    },
+    "fb_reel": {
+     "s": "pending",
+     "t": "2026-12-10T16:00:00Z"
+    },
+    "threads_reel": {
+     "s": "pending",
+     "t": "2026-12-10T16:00:00Z"
+    },
+    "bsky_reel": {
+     "s": "pending",
+     "t": "2026-12-10T16:00:00Z"
+    },
+    "yt_short": {
+     "s": "pending",
+     "t": "2026-12-10T16:00:00Z"
+    }
+   },
+   "published": false,
+   "partial": false,
+   "failed": false
   }
  ]
 }
