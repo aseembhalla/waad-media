@@ -5271,6 +5271,67 @@
    "published": false,
    "partial": false,
    "failed": false
+  },
+  {
+   "slug": "christmas-songs-streams",
+   "at": "2026-12-09T13:00:00Z",
+   "title": "Most-Streamed Christmas Songs on Spotify (2026)",
+   "caption": "Spotify's No. 3 Christmas song is about to lose its spot: Santa Tell Me leads Snowman by just 7.9m streams.\n\nAll I Want for Christmas Is You leads with 2.59bn streams, then Last Christmas at 2.31bn. Together they take 31% of the top 10's streams.\nSpotify counts compiled by Kworb, as of 22 Nov 2026.\n\nAriana or Sia: who takes third by Christmas?\n\nSource: B105.7 (Kworb Spotify data) (Top 10 Highest-Earning Christmas Songs on Spotify (2026)); World Today News (Top 10 most streamed Christmas songs on Spotify).\n\nFollow @worldasadataset for the world, quantified.\n\n#christmas #christmasmusic #mariahcarey #spotify #music #arianagrande #dataviz #worldasadataset",
+   "slides": [
+    "media/christmas-songs-streams/slide_01.jpg",
+    "media/christmas-songs-streams/slide_02.jpg",
+    "media/christmas-songs-streams/slide_03.jpg",
+    "media/christmas-songs-streams/slide_04.jpg",
+    "media/christmas-songs-streams/slide_05.jpg",
+    "media/christmas-songs-streams/slide_06.jpg"
+   ],
+   "reel": null,
+   "carousel": {
+    "ig_carousel": {
+     "s": "pending",
+     "t": "2026-12-09T13:00:00Z"
+    },
+    "fb_carousel": {
+     "s": "pending",
+     "t": "2026-12-09T13:00:00Z"
+    },
+    "threads": {
+     "s": "pending",
+     "t": "2026-12-09T13:00:00Z"
+    },
+    "bsky": {
+     "s": "pending",
+     "t": "2026-12-09T13:00:00Z"
+    },
+    "pin": {
+     "s": "off"
+    }
+   },
+   "video": {
+    "ig_reel": {
+     "s": "pending",
+     "t": "2026-12-11T16:00:00Z"
+    },
+    "fb_reel": {
+     "s": "pending",
+     "t": "2026-12-11T16:00:00Z"
+    },
+    "threads_reel": {
+     "s": "pending",
+     "t": "2026-12-11T16:00:00Z"
+    },
+    "bsky_reel": {
+     "s": "pending",
+     "t": "2026-12-11T16:00:00Z"
+    },
+    "yt_short": {
+     "s": "pending",
+     "t": "2026-12-11T16:00:00Z"
+    }
+   },
+   "published": false,
+   "partial": false,
+   "failed": false
   }
  ]
 }
