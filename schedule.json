@@ -5364,20 +5364,24 @@
    "reel": null,
    "carousel": {
     "ig_carousel": {
-     "s": "pending",
-     "t": "2026-12-09T13:00:00Z"
+     "s": "posted",
+     "t": "2026-12-09T13:03:30+00:00",
+     "url": "https://www.instagram.com/p/DgupETLiXQW/"
     },
     "fb_carousel": {
-     "s": "pending",
-     "t": "2026-12-09T13:00:00Z"
+     "s": "posted",
+     "t": "2026-12-09T13:03:45+00:00",
+     "url": "https://www.facebook.com/1374283439110690/posts/122116565979548276"
     },
     "threads": {
-     "s": "pending",
-     "t": "2026-12-09T13:00:00Z"
+     "s": "posted",
+     "t": "2026-12-09T13:05:00+00:00",
+     "url": "https://www.threads.com/@worldasadataset/post/DgupPDGgBSU"
     },
     "bsky": {
-     "s": "pending",
-     "t": "2026-12-09T13:00:00Z"
+     "s": "posted",
+     "t": "2026-12-09T13:05:04+00:00",
+     "url": "https://bsky.app/profile/did:plc:fsdtuqhzmwhhhj7reflydhyc/post/3n4aghqvqch2w"
     },
     "pin": {
      "s": "off"
@@ -5405,8 +5409,8 @@
      "t": "2026-12-11T16:00:00Z"
     }
    },
-   "published": false,
-   "partial": false,
+   "published": true,
+   "partial": true,
    "failed": false
   },
   {
