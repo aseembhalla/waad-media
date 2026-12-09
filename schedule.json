@@ -5260,28 +5260,33 @@
    },
    "video": {
     "ig_reel": {
-     "s": "pending",
-     "t": "2026-12-09T16:00:00Z"
+     "s": "posted",
+     "t": "2026-12-09T16:09:57+00:00",
+     "url": "https://www.instagram.com/reel/Dgu-YVVBSLB/"
     },
     "fb_reel": {
-     "s": "pending",
-     "t": "2026-12-09T16:00:00Z"
+     "s": "posted",
+     "t": "2026-12-09T16:10:05+00:00",
+     "url": "https://www.facebook.com/reel/1839934890620710"
     },
     "threads_reel": {
-     "s": "pending",
-     "t": "2026-12-09T16:00:00Z"
+     "s": "posted",
+     "t": "2026-12-09T16:10:51+00:00",
+     "url": "https://www.threads.com/@worldasadataset/post/Dgu-egSBBSj"
     },
     "bsky_reel": {
-     "s": "pending",
-     "t": "2026-12-09T16:00:00Z"
+     "s": "posted",
+     "t": "2026-12-09T16:11:15+00:00",
+     "url": "https://bsky.app/profile/did:plc:fsdtuqhzmwhhhj7reflydhyc/post/3n4aquo5qcq27"
     },
     "yt_short": {
-     "s": "pending",
-     "t": "2026-12-09T16:00:00Z"
+     "s": "posted",
+     "t": "2026-12-09T16:10:14+00:00",
+     "url": "https://youtube.com/shorts/xsN8jMZADpU"
     }
    },
    "published": true,
-   "partial": true,
+   "partial": false,
    "failed": false
   },
   {
